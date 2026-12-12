@@ -8,7 +8,7 @@
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:dfa0119fead67882b18e8395ddd0087434c2a7a4bd09352c5bc363072d4075ba}}
   mariadb: &mariadb-image ${WORDPRESS_MARIADB_IMAGE_TAG:-mariadb:${WORDPRESS_MARIADB_IMAGE_VERSION:-11.4@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476}}
-  wordpress: &wordpress-image ${WORDPRESS_IMAGE_TAG:-wordpress:${WORDPRESS_IMAGE_VERSION:-7.1.5@sha256:9b46af6a41fd0dcb2e5cf85033a6350d05010356847ede1cfcac5cf94292eb26}}
+  wordpress: &wordpress-image ${WORDPRESS_IMAGE_TAG:-wordpress:${WORDPRESS_IMAGE_VERSION:-7.2.0@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b}}
 
 networks:
   wordpress-network:
