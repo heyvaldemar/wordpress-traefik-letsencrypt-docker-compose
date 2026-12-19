@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.38] - 2026-12-19
+
 ### Security
 
 - **`wordpress:7.2.0` was rebuilt upstream**; the pin moved from `sha256:572ef519ee46…` to `sha256:8d801e7fb2d0…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -545,7 +549,8 @@ v1.2.0.
 
 - Shellcheck findings in both restore scripts.
 
-[Unreleased]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.37...HEAD
+[Unreleased]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.38...HEAD
+[1.10.38]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.37...v1.10.38
 [1.10.37]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.36...v1.10.37
 [1.10.36]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.35...v1.10.36
 [1.10.35]: https://github.com/heyvaldemar/wordpress-traefik-letsencrypt-docker-compose/compare/v1.10.34...v1.10.35
